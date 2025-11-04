@@ -5,7 +5,7 @@ import { getFirestore } from "firebase/firestore";
 import { getStorage } from "firebase/storage";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyD1XhFhe0SKF-xp3S24C9LYzSPBgWBQI8M",
+   apiKey: "AIzaSyD1XhFhe0SKF-xp3S24C9LYzSPBgWBQI8M",
   authDomain: "skilllink-95c7a.firebaseapp.com",
   projectId: "skilllink-95c7a",
   storageBucket: "skilllink-95c7a.firebasestorage.app",

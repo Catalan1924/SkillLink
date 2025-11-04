@@ -2,5 +2,10 @@
 @tailwind components;
 @tailwind utilities;
 
-
-html, body, #root { height: 100%; }
+/* smooth color-mode transition */
+:root {
+  --transition-duration: 180ms;
+}
+html {
+  transition: background-color var(--transition-duration), color var(--transition-duration);
+}
